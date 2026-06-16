@@ -1,0 +1,18 @@
+{
+  "name": "@videoloc/common",
+  "version": "1.0.0",
+  "description": "视频本地化平台公共类型、DAG引擎、状态机与模型抽象",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "uuid": "^9.0.0",
+    "eventemitter3": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/uuid": "^9.0.0"
+  }
+}
